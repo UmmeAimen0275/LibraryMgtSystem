@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\LibraryMgtSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|c:\\users\\hp\\onedrive\\desktop\\software enginering\\se6a\\advance database managment system\\librarymgtsystem\\librarymgtsystem\\dbaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|solutionrelative:dbaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\LibraryMgtSystem\\welcomeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|solutionrelative:welcomeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\LibraryMgtSystem\\membersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|solutionrelative:membersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 362,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DBAccess.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\LibraryMgtSystem\\DBAccess.cs",
+              "RelativeDocumentMoniker": "DBAccess.cs",
+              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\LibraryMgtSystem\\DBAccess.cs",
+              "RelativeToolTip": "DBAccess.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T04:09:11.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WelcomeForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\LibraryMgtSystem\\WelcomeForm.cs",
+              "RelativeDocumentMoniker": "WelcomeForm.cs",
+              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Web Engineering\\WE\\LibraryMgtSystem\\WelcomeForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Web Engineering\\WE\\LibraryMgtSystem\\WelcomeForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T06:26:07.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MembersForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\LibraryMgtSystem\\MembersForm.cs",
+              "RelativeDocumentMoniker": "MembersForm.cs",
+              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Web Engineering\\WE\\LibraryMgtSystem\\MembersForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Web Engineering\\WE\\LibraryMgtSystem\\MembersForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T15:01:55.379Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
