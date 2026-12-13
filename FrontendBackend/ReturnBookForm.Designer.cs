@@ -34,13 +34,13 @@
 			this.btnReturnBook = new System.Windows.Forms.Button();
 			this.btnCalculateFine = new System.Windows.Forms.Button();
 			this.txtFineAmount = new System.Windows.Forms.TextBox();
-			this.cmbReturnedCondition = new System.Windows.Forms.ComboBox();
-			this.textBox1 = new System.Windows.Forms.TextBox();
+			this.cmbCondition = new System.Windows.Forms.ComboBox();
 			this.dtpReturnDate = new System.Windows.Forms.DateTimePicker();
 			this.label4 = new System.Windows.Forms.Label();
 			this.label3 = new System.Windows.Forms.Label();
 			this.label2 = new System.Windows.Forms.Label();
 			this.label1 = new System.Windows.Forms.Label();
+			this.cmbIssue = new System.Windows.Forms.ComboBox();
 			this.panel1.SuspendLayout();
 			this.SuspendLayout();
 			// 
@@ -48,13 +48,13 @@
 			// 
 			this.panel1.Anchor = System.Windows.Forms.AnchorStyles.None;
 			this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(23)))), ((int)(((byte)(43)))), ((int)(((byte)(77)))));
+			this.panel1.Controls.Add(this.cmbIssue);
 			this.panel1.Controls.Add(this.label5);
 			this.panel1.Controls.Add(this.btnBack);
 			this.panel1.Controls.Add(this.btnReturnBook);
 			this.panel1.Controls.Add(this.btnCalculateFine);
 			this.panel1.Controls.Add(this.txtFineAmount);
-			this.panel1.Controls.Add(this.cmbReturnedCondition);
-			this.panel1.Controls.Add(this.textBox1);
+			this.panel1.Controls.Add(this.cmbCondition);
 			this.panel1.Controls.Add(this.dtpReturnDate);
 			this.panel1.Controls.Add(this.label4);
 			this.panel1.Controls.Add(this.label3);
@@ -98,6 +98,7 @@
 			this.btnReturnBook.TabIndex = 18;
 			this.btnReturnBook.Text = "Return Book";
 			this.btnReturnBook.UseVisualStyleBackColor = true;
+			this.btnReturnBook.Click += new System.EventHandler(this.btnReturnBook_Click);
 			// 
 			// btnCalculateFine
 			// 
@@ -117,22 +118,14 @@
 			this.txtFineAmount.Size = new System.Drawing.Size(200, 30);
 			this.txtFineAmount.TabIndex = 16;
 			// 
-			// cmbReturnedCondition
+			// cmbCondition
 			// 
-			this.cmbReturnedCondition.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.cmbReturnedCondition.FormattingEnabled = true;
-			this.cmbReturnedCondition.Location = new System.Drawing.Point(283, 214);
-			this.cmbReturnedCondition.Name = "cmbReturnedCondition";
-			this.cmbReturnedCondition.Size = new System.Drawing.Size(200, 31);
-			this.cmbReturnedCondition.TabIndex = 15;
-			// 
-			// textBox1
-			// 
-			this.textBox1.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.textBox1.Location = new System.Drawing.Point(283, 86);
-			this.textBox1.Name = "textBox1";
-			this.textBox1.Size = new System.Drawing.Size(200, 30);
-			this.textBox1.TabIndex = 14;
+			this.cmbCondition.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.cmbCondition.FormattingEnabled = true;
+			this.cmbCondition.Location = new System.Drawing.Point(283, 214);
+			this.cmbCondition.Name = "cmbCondition";
+			this.cmbCondition.Size = new System.Drawing.Size(200, 31);
+			this.cmbCondition.TabIndex = 15;
 			// 
 			// dtpReturnDate
 			// 
@@ -186,9 +179,17 @@
 			this.label1.Location = new System.Drawing.Point(78, 93);
 			this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.label1.Name = "label1";
-			this.label1.Size = new System.Drawing.Size(69, 23);
+			this.label1.Size = new System.Drawing.Size(53, 23);
 			this.label1.TabIndex = 12;
-			this.label1.Text = "Issue Id";
+			this.label1.Text = "Issue ";
+			// 
+			// cmbIssue
+			// 
+			this.cmbIssue.FormattingEnabled = true;
+			this.cmbIssue.Location = new System.Drawing.Point(283, 85);
+			this.cmbIssue.Name = "cmbIssue";
+			this.cmbIssue.Size = new System.Drawing.Size(200, 31);
+			this.cmbIssue.TabIndex = 27;
 			// 
 			// ReturnBookForm
 			// 
@@ -212,8 +213,7 @@
 
 		private System.Windows.Forms.Panel panel1;
 		private System.Windows.Forms.TextBox txtFineAmount;
-		private System.Windows.Forms.ComboBox cmbReturnedCondition;
-		private System.Windows.Forms.TextBox textBox1;
+		private System.Windows.Forms.ComboBox cmbCondition;
 		private System.Windows.Forms.DateTimePicker dtpReturnDate;
 		private System.Windows.Forms.Label label4;
 		private System.Windows.Forms.Label label3;
@@ -223,5 +223,6 @@
 		private System.Windows.Forms.Button btnCalculateFine;
 		private System.Windows.Forms.Button btnBack;
 		private System.Windows.Forms.Label label5;
+		private System.Windows.Forms.ComboBox cmbIssue;
 	}
 }

@@ -98,6 +98,7 @@
 			this.btnClear.TabIndex = 18;
 			this.btnClear.Text = "Clear";
 			this.btnClear.UseVisualStyleBackColor = true;
+			this.btnClear.Click += new System.EventHandler(this.btnClear_Click);
 			// 
 			// btnIssueBook
 			// 
@@ -108,6 +109,7 @@
 			this.btnIssueBook.TabIndex = 17;
 			this.btnIssueBook.Text = "Issue Book";
 			this.btnIssueBook.UseVisualStyleBackColor = true;
+			this.btnIssueBook.Click += new System.EventHandler(this.btnIssueBook_Click);
 			// 
 			// dtpDueDate
 			// 
@@ -190,9 +192,9 @@
 			this.label2.Location = new System.Drawing.Point(92, 125);
 			this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.label2.Name = "label2";
-			this.label2.Size = new System.Drawing.Size(104, 23);
+			this.label2.Size = new System.Drawing.Size(163, 23);
 			this.label2.TabIndex = 11;
-			this.label2.Text = "Select Book";
+			this.label2.Text = "Select Issued  Book";
 			this.label2.Click += new System.EventHandler(this.label1_Click);
 			// 
 			// IssueBookForm
