@@ -30,24 +30,24 @@
 		{
 			this.dgvBooks = new System.Windows.Forms.DataGridView();
 			this.panel1 = new System.Windows.Forms.Panel();
+			this.txtTotalQuantity = new System.Windows.Forms.TextBox();
+			this.txtPrice = new System.Windows.Forms.TextBox();
 			this.label6 = new System.Windows.Forms.Label();
 			this.button5 = new System.Windows.Forms.Button();
 			this.btnClear = new System.Windows.Forms.Button();
 			this.btnDeleteBook = new System.Windows.Forms.Button();
 			this.btnUpdateBook = new System.Windows.Forms.Button();
 			this.btnAddBook = new System.Windows.Forms.Button();
-			this.textBox4 = new System.Windows.Forms.TextBox();
-			this.textAuthorId = new System.Windows.Forms.TextBox();
+			this.txtISBN = new System.Windows.Forms.TextBox();
 			this.txtBookTitle = new System.Windows.Forms.TextBox();
-			this.textBookPublisher = new System.Windows.Forms.TextBox();
+			this.txtPublisher = new System.Windows.Forms.TextBox();
+			this.label7 = new System.Windows.Forms.Label();
 			this.label5 = new System.Windows.Forms.Label();
 			this.label4 = new System.Windows.Forms.Label();
 			this.label3 = new System.Windows.Forms.Label();
 			this.label2 = new System.Windows.Forms.Label();
 			this.label1 = new System.Windows.Forms.Label();
-			this.textPrice = new System.Windows.Forms.TextBox();
-			this.label7 = new System.Windows.Forms.Label();
-			this.txtQuantity = new System.Windows.Forms.TextBox();
+			this.cmbAuthor = new System.Windows.Forms.ComboBox();
 			((System.ComponentModel.ISupportInitialize)(this.dgvBooks)).BeginInit();
 			this.panel1.SuspendLayout();
 			this.SuspendLayout();
@@ -63,23 +63,24 @@
 			this.dgvBooks.RowTemplate.Height = 24;
 			this.dgvBooks.Size = new System.Drawing.Size(1000, 150);
 			this.dgvBooks.TabIndex = 0;
+			this.dgvBooks.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvBooks_CellClick);
 			// 
 			// panel1
 			// 
 			this.panel1.Anchor = System.Windows.Forms.AnchorStyles.None;
 			this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(23)))), ((int)(((byte)(43)))), ((int)(((byte)(77)))));
-			this.panel1.Controls.Add(this.txtQuantity);
-			this.panel1.Controls.Add(this.textPrice);
+			this.panel1.Controls.Add(this.cmbAuthor);
+			this.panel1.Controls.Add(this.txtTotalQuantity);
+			this.panel1.Controls.Add(this.txtPrice);
 			this.panel1.Controls.Add(this.label6);
 			this.panel1.Controls.Add(this.button5);
 			this.panel1.Controls.Add(this.btnClear);
 			this.panel1.Controls.Add(this.btnDeleteBook);
 			this.panel1.Controls.Add(this.btnUpdateBook);
 			this.panel1.Controls.Add(this.btnAddBook);
-			this.panel1.Controls.Add(this.textBox4);
-			this.panel1.Controls.Add(this.textAuthorId);
+			this.panel1.Controls.Add(this.txtISBN);
 			this.panel1.Controls.Add(this.txtBookTitle);
-			this.panel1.Controls.Add(this.textBookPublisher);
+			this.panel1.Controls.Add(this.txtPublisher);
 			this.panel1.Controls.Add(this.label7);
 			this.panel1.Controls.Add(this.label5);
 			this.panel1.Controls.Add(this.label4);
@@ -90,6 +91,22 @@
 			this.panel1.Name = "panel1";
 			this.panel1.Size = new System.Drawing.Size(1000, 497);
 			this.panel1.TabIndex = 1;
+			// 
+			// txtTotalQuantity
+			// 
+			this.txtTotalQuantity.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.txtTotalQuantity.Location = new System.Drawing.Point(330, 289);
+			this.txtTotalQuantity.Name = "txtTotalQuantity";
+			this.txtTotalQuantity.Size = new System.Drawing.Size(121, 30);
+			this.txtTotalQuantity.TabIndex = 27;
+			// 
+			// txtPrice
+			// 
+			this.txtPrice.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.txtPrice.Location = new System.Drawing.Point(330, 252);
+			this.txtPrice.Name = "txtPrice";
+			this.txtPrice.Size = new System.Drawing.Size(121, 30);
+			this.txtPrice.TabIndex = 27;
 			// 
 			// label6
 			// 
@@ -124,6 +141,7 @@
 			this.btnClear.TabIndex = 6;
 			this.btnClear.Text = "Clear";
 			this.btnClear.UseVisualStyleBackColor = true;
+			this.btnClear.Click += new System.EventHandler(this.btnClear_Click);
 			// 
 			// btnDeleteBook
 			// 
@@ -134,6 +152,7 @@
 			this.btnDeleteBook.TabIndex = 6;
 			this.btnDeleteBook.Text = "Delete BOOK";
 			this.btnDeleteBook.UseVisualStyleBackColor = true;
+			this.btnDeleteBook.Click += new System.EventHandler(this.btnDeleteBook_Click);
 			// 
 			// btnUpdateBook
 			// 
@@ -144,6 +163,7 @@
 			this.btnUpdateBook.TabIndex = 6;
 			this.btnUpdateBook.Text = "Update Book";
 			this.btnUpdateBook.UseVisualStyleBackColor = true;
+			this.btnUpdateBook.Click += new System.EventHandler(this.btnUpdateBook_Click);
 			// 
 			// btnAddBook
 			// 
@@ -154,22 +174,15 @@
 			this.btnAddBook.TabIndex = 6;
 			this.btnAddBook.Text = "Add Book";
 			this.btnAddBook.UseVisualStyleBackColor = true;
+			this.btnAddBook.Click += new System.EventHandler(this.btnAddBook_Click);
 			// 
-			// textBox4
+			// txtISBN
 			// 
-			this.textBox4.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.textBox4.Location = new System.Drawing.Point(330, 128);
-			this.textBox4.Name = "textBox4";
-			this.textBox4.Size = new System.Drawing.Size(121, 30);
-			this.textBox4.TabIndex = 4;
-			// 
-			// textAuthorId
-			// 
-			this.textAuthorId.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.textAuthorId.Location = new System.Drawing.Point(330, 173);
-			this.textAuthorId.Name = "textAuthorId";
-			this.textAuthorId.Size = new System.Drawing.Size(121, 30);
-			this.textAuthorId.TabIndex = 3;
+			this.txtISBN.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.txtISBN.Location = new System.Drawing.Point(330, 128);
+			this.txtISBN.Name = "txtISBN";
+			this.txtISBN.Size = new System.Drawing.Size(121, 30);
+			this.txtISBN.TabIndex = 4;
 			// 
 			// txtBookTitle
 			// 
@@ -179,13 +192,24 @@
 			this.txtBookTitle.Size = new System.Drawing.Size(121, 30);
 			this.txtBookTitle.TabIndex = 2;
 			// 
-			// textBookPublisher
+			// txtPublisher
 			// 
-			this.textBookPublisher.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.textBookPublisher.Location = new System.Drawing.Point(330, 211);
-			this.textBookPublisher.Name = "textBookPublisher";
-			this.textBookPublisher.Size = new System.Drawing.Size(121, 30);
-			this.textBookPublisher.TabIndex = 1;
+			this.txtPublisher.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.txtPublisher.Location = new System.Drawing.Point(330, 211);
+			this.txtPublisher.Name = "txtPublisher";
+			this.txtPublisher.Size = new System.Drawing.Size(121, 30);
+			this.txtPublisher.TabIndex = 1;
+			// 
+			// label7
+			// 
+			this.label7.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.label7.AutoSize = true;
+			this.label7.ForeColor = System.Drawing.Color.White;
+			this.label7.Location = new System.Drawing.Point(137, 289);
+			this.label7.Name = "label7";
+			this.label7.Size = new System.Drawing.Size(124, 23);
+			this.label7.TabIndex = 0;
+			this.label7.Text = "Total Quantity";
 			// 
 			// label5
 			// 
@@ -216,9 +240,9 @@
 			this.label3.ForeColor = System.Drawing.Color.White;
 			this.label3.Location = new System.Drawing.Point(137, 173);
 			this.label3.Name = "label3";
-			this.label3.Size = new System.Drawing.Size(89, 23);
+			this.label3.Size = new System.Drawing.Size(71, 23);
 			this.label3.TabIndex = 0;
-			this.label3.Text = "Author ID";
+			this.label3.Text = "Author ";
 			// 
 			// label2
 			// 
@@ -243,32 +267,13 @@
 			this.label1.Text = "Publisher";
 			this.label1.Click += new System.EventHandler(this.label1_Click);
 			// 
-			// textPrice
+			// cmbAuthor
 			// 
-			this.textPrice.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.textPrice.Location = new System.Drawing.Point(330, 252);
-			this.textPrice.Name = "textPrice";
-			this.textPrice.Size = new System.Drawing.Size(121, 30);
-			this.textPrice.TabIndex = 27;
-			// 
-			// label7
-			// 
-			this.label7.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.label7.AutoSize = true;
-			this.label7.ForeColor = System.Drawing.Color.White;
-			this.label7.Location = new System.Drawing.Point(137, 289);
-			this.label7.Name = "label7";
-			this.label7.Size = new System.Drawing.Size(124, 23);
-			this.label7.TabIndex = 0;
-			this.label7.Text = "Total Quantity";
-			// 
-			// txtQuantity
-			// 
-			this.txtQuantity.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.txtQuantity.Location = new System.Drawing.Point(330, 289);
-			this.txtQuantity.Name = "txtQuantity";
-			this.txtQuantity.Size = new System.Drawing.Size(121, 30);
-			this.txtQuantity.TabIndex = 27;
+			this.cmbAuthor.FormattingEnabled = true;
+			this.cmbAuthor.Location = new System.Drawing.Point(330, 165);
+			this.cmbAuthor.Name = "cmbAuthor";
+			this.cmbAuthor.Size = new System.Drawing.Size(121, 31);
+			this.cmbAuthor.TabIndex = 28;
 			// 
 			// BooksForm
 			// 
@@ -299,18 +304,18 @@
 		private System.Windows.Forms.Button btnDeleteBook;
 		private System.Windows.Forms.Button btnUpdateBook;
 		private System.Windows.Forms.Button btnAddBook;
-		private System.Windows.Forms.TextBox textBox4;
-		private System.Windows.Forms.TextBox textAuthorId;
+		private System.Windows.Forms.TextBox txtISBN;
 		private System.Windows.Forms.TextBox txtBookTitle;
-		private System.Windows.Forms.TextBox textBookPublisher;
+		private System.Windows.Forms.TextBox txtPublisher;
 		private System.Windows.Forms.Label label5;
 		private System.Windows.Forms.Label label4;
 		private System.Windows.Forms.Label label3;
 		private System.Windows.Forms.Label label2;
 		private System.Windows.Forms.Button button5;
 		private System.Windows.Forms.Label label6;
-		private System.Windows.Forms.TextBox textPrice;
+		private System.Windows.Forms.TextBox txtPrice;
 		private System.Windows.Forms.Label label7;
-		private System.Windows.Forms.TextBox txtQuantity;
+		private System.Windows.Forms.TextBox txtTotalQuantity;
+		private System.Windows.Forms.ComboBox cmbAuthor;
 	}
 }
