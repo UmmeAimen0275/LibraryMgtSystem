@@ -29,18 +29,18 @@
 		private void InitializeComponent()
 		{
 			this.panel1 = new System.Windows.Forms.Panel();
-			this.button3 = new System.Windows.Forms.Button();
-			this.button2 = new System.Windows.Forms.Button();
-			this.button1 = new System.Windows.Forms.Button();
-			this.textBox2 = new System.Windows.Forms.TextBox();
-			this.comboBox1 = new System.Windows.Forms.ComboBox();
+			this.label5 = new System.Windows.Forms.Label();
+			this.btnBack = new System.Windows.Forms.Button();
+			this.btnReturnBook = new System.Windows.Forms.Button();
+			this.btnCalculateFine = new System.Windows.Forms.Button();
+			this.txtFineAmount = new System.Windows.Forms.TextBox();
+			this.cmbReturnedCondition = new System.Windows.Forms.ComboBox();
 			this.textBox1 = new System.Windows.Forms.TextBox();
-			this.dateTimePicker1 = new System.Windows.Forms.DateTimePicker();
+			this.dtpReturnDate = new System.Windows.Forms.DateTimePicker();
 			this.label4 = new System.Windows.Forms.Label();
 			this.label3 = new System.Windows.Forms.Label();
 			this.label2 = new System.Windows.Forms.Label();
 			this.label1 = new System.Windows.Forms.Label();
-			this.label5 = new System.Windows.Forms.Label();
 			this.panel1.SuspendLayout();
 			this.SuspendLayout();
 			// 
@@ -49,13 +49,13 @@
 			this.panel1.Anchor = System.Windows.Forms.AnchorStyles.None;
 			this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(23)))), ((int)(((byte)(43)))), ((int)(((byte)(77)))));
 			this.panel1.Controls.Add(this.label5);
-			this.panel1.Controls.Add(this.button3);
-			this.panel1.Controls.Add(this.button2);
-			this.panel1.Controls.Add(this.button1);
-			this.panel1.Controls.Add(this.textBox2);
-			this.panel1.Controls.Add(this.comboBox1);
+			this.panel1.Controls.Add(this.btnBack);
+			this.panel1.Controls.Add(this.btnReturnBook);
+			this.panel1.Controls.Add(this.btnCalculateFine);
+			this.panel1.Controls.Add(this.txtFineAmount);
+			this.panel1.Controls.Add(this.cmbReturnedCondition);
 			this.panel1.Controls.Add(this.textBox1);
-			this.panel1.Controls.Add(this.dateTimePicker1);
+			this.panel1.Controls.Add(this.dtpReturnDate);
 			this.panel1.Controls.Add(this.label4);
 			this.panel1.Controls.Add(this.label3);
 			this.panel1.Controls.Add(this.label2);
@@ -65,54 +65,66 @@
 			this.panel1.Size = new System.Drawing.Size(1000, 647);
 			this.panel1.TabIndex = 0;
 			// 
-			// button3
+			// label5
 			// 
-			this.button3.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.button3.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.button3.Location = new System.Drawing.Point(12, 12);
-			this.button3.Name = "button3";
-			this.button3.Size = new System.Drawing.Size(94, 38);
-			this.button3.TabIndex = 25;
-			this.button3.Text = "← Back";
-			this.button3.UseVisualStyleBackColor = true;
-			this.button3.Click += new System.EventHandler(this.button3_Click);
+			this.label5.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.label5.AutoSize = true;
+			this.label5.Font = new System.Drawing.Font("Segoe UI", 15F);
+			this.label5.ForeColor = System.Drawing.Color.White;
+			this.label5.Location = new System.Drawing.Point(357, 15);
+			this.label5.Name = "label5";
+			this.label5.Size = new System.Drawing.Size(150, 35);
+			this.label5.TabIndex = 26;
+			this.label5.Text = "Return Book";
 			// 
-			// button2
+			// btnBack
 			// 
-			this.button2.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.button2.Location = new System.Drawing.Point(283, 414);
-			this.button2.Name = "button2";
-			this.button2.Size = new System.Drawing.Size(142, 59);
-			this.button2.TabIndex = 18;
-			this.button2.Text = "Return Book";
-			this.button2.UseVisualStyleBackColor = true;
+			this.btnBack.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.btnBack.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.btnBack.Location = new System.Drawing.Point(12, 12);
+			this.btnBack.Name = "btnBack";
+			this.btnBack.Size = new System.Drawing.Size(94, 38);
+			this.btnBack.TabIndex = 25;
+			this.btnBack.Text = "← Back";
+			this.btnBack.UseVisualStyleBackColor = true;
+			this.btnBack.Click += new System.EventHandler(this.button3_Click);
 			// 
-			// button1
+			// btnReturnBook
 			// 
-			this.button1.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.button1.Location = new System.Drawing.Point(82, 414);
-			this.button1.Name = "button1";
-			this.button1.Size = new System.Drawing.Size(142, 59);
-			this.button1.TabIndex = 17;
-			this.button1.Text = "Calculate Fine";
-			this.button1.UseVisualStyleBackColor = true;
+			this.btnReturnBook.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.btnReturnBook.Location = new System.Drawing.Point(283, 414);
+			this.btnReturnBook.Name = "btnReturnBook";
+			this.btnReturnBook.Size = new System.Drawing.Size(142, 59);
+			this.btnReturnBook.TabIndex = 18;
+			this.btnReturnBook.Text = "Return Book";
+			this.btnReturnBook.UseVisualStyleBackColor = true;
 			// 
-			// textBox2
+			// btnCalculateFine
 			// 
-			this.textBox2.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.textBox2.Location = new System.Drawing.Point(283, 274);
-			this.textBox2.Name = "textBox2";
-			this.textBox2.Size = new System.Drawing.Size(200, 30);
-			this.textBox2.TabIndex = 16;
+			this.btnCalculateFine.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.btnCalculateFine.Location = new System.Drawing.Point(82, 414);
+			this.btnCalculateFine.Name = "btnCalculateFine";
+			this.btnCalculateFine.Size = new System.Drawing.Size(142, 59);
+			this.btnCalculateFine.TabIndex = 17;
+			this.btnCalculateFine.Text = "Calculate Fine";
+			this.btnCalculateFine.UseVisualStyleBackColor = true;
 			// 
-			// comboBox1
+			// txtFineAmount
 			// 
-			this.comboBox1.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.comboBox1.FormattingEnabled = true;
-			this.comboBox1.Location = new System.Drawing.Point(283, 214);
-			this.comboBox1.Name = "comboBox1";
-			this.comboBox1.Size = new System.Drawing.Size(200, 31);
-			this.comboBox1.TabIndex = 15;
+			this.txtFineAmount.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.txtFineAmount.Location = new System.Drawing.Point(283, 274);
+			this.txtFineAmount.Name = "txtFineAmount";
+			this.txtFineAmount.Size = new System.Drawing.Size(200, 30);
+			this.txtFineAmount.TabIndex = 16;
+			// 
+			// cmbReturnedCondition
+			// 
+			this.cmbReturnedCondition.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.cmbReturnedCondition.FormattingEnabled = true;
+			this.cmbReturnedCondition.Location = new System.Drawing.Point(283, 214);
+			this.cmbReturnedCondition.Name = "cmbReturnedCondition";
+			this.cmbReturnedCondition.Size = new System.Drawing.Size(200, 31);
+			this.cmbReturnedCondition.TabIndex = 15;
 			// 
 			// textBox1
 			// 
@@ -122,13 +134,13 @@
 			this.textBox1.Size = new System.Drawing.Size(200, 30);
 			this.textBox1.TabIndex = 14;
 			// 
-			// dateTimePicker1
+			// dtpReturnDate
 			// 
-			this.dateTimePicker1.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.dateTimePicker1.Location = new System.Drawing.Point(283, 151);
-			this.dateTimePicker1.Name = "dateTimePicker1";
-			this.dateTimePicker1.Size = new System.Drawing.Size(200, 30);
-			this.dateTimePicker1.TabIndex = 13;
+			this.dtpReturnDate.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.dtpReturnDate.Location = new System.Drawing.Point(283, 151);
+			this.dtpReturnDate.Name = "dtpReturnDate";
+			this.dtpReturnDate.Size = new System.Drawing.Size(200, 30);
+			this.dtpReturnDate.TabIndex = 13;
 			// 
 			// label4
 			// 
@@ -178,18 +190,6 @@
 			this.label1.TabIndex = 12;
 			this.label1.Text = "Issue Id";
 			// 
-			// label5
-			// 
-			this.label5.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.label5.AutoSize = true;
-			this.label5.Font = new System.Drawing.Font("Segoe UI", 15F);
-			this.label5.ForeColor = System.Drawing.Color.White;
-			this.label5.Location = new System.Drawing.Point(357, 15);
-			this.label5.Name = "label5";
-			this.label5.Size = new System.Drawing.Size(150, 35);
-			this.label5.TabIndex = 26;
-			this.label5.Text = "Return Book";
-			// 
 			// ReturnBookForm
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(10F, 23F);
@@ -211,17 +211,17 @@
 		#endregion
 
 		private System.Windows.Forms.Panel panel1;
-		private System.Windows.Forms.TextBox textBox2;
-		private System.Windows.Forms.ComboBox comboBox1;
+		private System.Windows.Forms.TextBox txtFineAmount;
+		private System.Windows.Forms.ComboBox cmbReturnedCondition;
 		private System.Windows.Forms.TextBox textBox1;
-		private System.Windows.Forms.DateTimePicker dateTimePicker1;
+		private System.Windows.Forms.DateTimePicker dtpReturnDate;
 		private System.Windows.Forms.Label label4;
 		private System.Windows.Forms.Label label3;
 		private System.Windows.Forms.Label label2;
 		private System.Windows.Forms.Label label1;
-		private System.Windows.Forms.Button button2;
-		private System.Windows.Forms.Button button1;
-		private System.Windows.Forms.Button button3;
+		private System.Windows.Forms.Button btnReturnBook;
+		private System.Windows.Forms.Button btnCalculateFine;
+		private System.Windows.Forms.Button btnBack;
 		private System.Windows.Forms.Label label5;
 	}
 }

@@ -7,6 +7,7 @@ namespace LibraryMgtSystem
 {
 	internal class DBAccess
 	{
+	
 		// Connection string for  SQL Server database.
 		private static string connectionString =
 			@"Server=.\SQLEXPRESS;

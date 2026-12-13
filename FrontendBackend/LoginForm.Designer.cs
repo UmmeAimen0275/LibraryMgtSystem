@@ -31,11 +31,11 @@
 			this.label1 = new System.Windows.Forms.Label();
 			this.label5 = new System.Windows.Forms.Label();
 			this.label4 = new System.Windows.Forms.Label();
-			this.textBox1 = new System.Windows.Forms.TextBox();
-			this.textBox2 = new System.Windows.Forms.TextBox();
-			this.button1 = new System.Windows.Forms.Button();
-			this.linkLabel1 = new System.Windows.Forms.LinkLabel();
-			this.button2 = new System.Windows.Forms.Button();
+			this.txtUserName = new System.Windows.Forms.TextBox();
+			this.txtPassword = new System.Windows.Forms.TextBox();
+			this.btnLogin = new System.Windows.Forms.Button();
+			this.lnkSignUp = new System.Windows.Forms.LinkLabel();
+			this.btnBack = new System.Windows.Forms.Button();
 			this.SuspendLayout();
 			// 
 			// label1
@@ -73,59 +73,60 @@
 			this.label4.TabIndex = 13;
 			this.label4.Text = "User name";
 			// 
-			// textBox1
+			// txtUserName
 			// 
-			this.textBox1.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.textBox1.Location = new System.Drawing.Point(424, 139);
-			this.textBox1.Name = "textBox1";
-			this.textBox1.Size = new System.Drawing.Size(100, 22);
-			this.textBox1.TabIndex = 14;
+			this.txtUserName.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.txtUserName.Location = new System.Drawing.Point(424, 139);
+			this.txtUserName.Name = "txtUserName";
+			this.txtUserName.Size = new System.Drawing.Size(100, 22);
+			this.txtUserName.TabIndex = 14;
 			// 
-			// textBox2
+			// txtPassword
 			// 
-			this.textBox2.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.textBox2.Location = new System.Drawing.Point(424, 187);
-			this.textBox2.Name = "textBox2";
-			this.textBox2.PasswordChar = '*';
-			this.textBox2.Size = new System.Drawing.Size(100, 22);
-			this.textBox2.TabIndex = 15;
+			this.txtPassword.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.txtPassword.Location = new System.Drawing.Point(424, 187);
+			this.txtPassword.Name = "txtPassword";
+			this.txtPassword.PasswordChar = '*';
+			this.txtPassword.Size = new System.Drawing.Size(100, 22);
+			this.txtPassword.TabIndex = 15;
+			this.txtPassword.UseSystemPasswordChar = true;
 			// 
-			// button1
+			// btnLogin
 			// 
-			this.button1.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.button1.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.button1.Location = new System.Drawing.Point(313, 255);
-			this.button1.Name = "button1";
-			this.button1.Size = new System.Drawing.Size(110, 37);
-			this.button1.TabIndex = 16;
-			this.button1.Text = "Login";
-			this.button1.UseVisualStyleBackColor = true;
-			this.button1.Click += new System.EventHandler(this.button1_Click);
+			this.btnLogin.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.btnLogin.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.btnLogin.Location = new System.Drawing.Point(313, 255);
+			this.btnLogin.Name = "btnLogin";
+			this.btnLogin.Size = new System.Drawing.Size(110, 37);
+			this.btnLogin.TabIndex = 16;
+			this.btnLogin.Text = "Login";
+			this.btnLogin.UseVisualStyleBackColor = true;
+			this.btnLogin.Click += new System.EventHandler(this.button1_Click);
 			// 
-			// linkLabel1
+			// lnkSignUp
 			// 
-			this.linkLabel1.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.linkLabel1.AutoSize = true;
-			this.linkLabel1.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.linkLabel1.LinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(59)))), ((int)(((byte)(130)))), ((int)(((byte)(246)))));
-			this.linkLabel1.Location = new System.Drawing.Point(227, 345);
-			this.linkLabel1.Name = "linkLabel1";
-			this.linkLabel1.Size = new System.Drawing.Size(358, 28);
-			this.linkLabel1.TabIndex = 17;
-			this.linkLabel1.TabStop = true;
-			this.linkLabel1.Text = "Don\'t have an account? Sign up here";
-			this.linkLabel1.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.linkLabel1_LinkClicked);
+			this.lnkSignUp.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.lnkSignUp.AutoSize = true;
+			this.lnkSignUp.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.lnkSignUp.LinkColor = System.Drawing.Color.FromArgb(((int)(((byte)(59)))), ((int)(((byte)(130)))), ((int)(((byte)(246)))));
+			this.lnkSignUp.Location = new System.Drawing.Point(227, 345);
+			this.lnkSignUp.Name = "lnkSignUp";
+			this.lnkSignUp.Size = new System.Drawing.Size(358, 28);
+			this.lnkSignUp.TabIndex = 17;
+			this.lnkSignUp.TabStop = true;
+			this.lnkSignUp.Text = "Don\'t have an account? Sign up here";
+			this.lnkSignUp.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.linkLabel1_LinkClicked);
 			// 
-			// button2
+			// btnBack
 			// 
-			this.button2.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.button2.Location = new System.Drawing.Point(12, 31);
-			this.button2.Name = "button2";
-			this.button2.Size = new System.Drawing.Size(94, 38);
-			this.button2.TabIndex = 24;
-			this.button2.Text = "← Back";
-			this.button2.UseVisualStyleBackColor = true;
-			this.button2.Click += new System.EventHandler(this.button2_Click);
+			this.btnBack.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.btnBack.Location = new System.Drawing.Point(12, 31);
+			this.btnBack.Name = "btnBack";
+			this.btnBack.Size = new System.Drawing.Size(94, 38);
+			this.btnBack.TabIndex = 24;
+			this.btnBack.Text = "← Back";
+			this.btnBack.UseVisualStyleBackColor = true;
+			this.btnBack.Click += new System.EventHandler(this.button2_Click);
 			// 
 			// LoginForm
 			// 
@@ -133,11 +134,11 @@
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(23)))), ((int)(((byte)(43)))), ((int)(((byte)(77)))));
 			this.ClientSize = new System.Drawing.Size(800, 450);
-			this.Controls.Add(this.button2);
-			this.Controls.Add(this.linkLabel1);
-			this.Controls.Add(this.button1);
-			this.Controls.Add(this.textBox2);
-			this.Controls.Add(this.textBox1);
+			this.Controls.Add(this.btnBack);
+			this.Controls.Add(this.lnkSignUp);
+			this.Controls.Add(this.btnLogin);
+			this.Controls.Add(this.txtPassword);
+			this.Controls.Add(this.txtUserName);
 			this.Controls.Add(this.label5);
 			this.Controls.Add(this.label4);
 			this.Controls.Add(this.label1);
@@ -156,10 +157,10 @@
 		private System.Windows.Forms.Label label1;
 		private System.Windows.Forms.Label label5;
 		private System.Windows.Forms.Label label4;
-		private System.Windows.Forms.TextBox textBox1;
-		private System.Windows.Forms.TextBox textBox2;
-		private System.Windows.Forms.Button button1;
-		private System.Windows.Forms.LinkLabel linkLabel1;
-		private System.Windows.Forms.Button button2;
+		private System.Windows.Forms.TextBox txtUserName;
+		private System.Windows.Forms.TextBox txtPassword;
+		private System.Windows.Forms.Button btnLogin;
+		private System.Windows.Forms.LinkLabel lnkSignUp;
+		private System.Windows.Forms.Button btnBack;
 	}
 }

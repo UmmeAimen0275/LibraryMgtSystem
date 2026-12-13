@@ -17,3 +17,22 @@ C:\Users\Hp\OneDrive\Desktop\Software Enginering\SE6A\Web Engineering\WE\Library
 C:\Users\Hp\OneDrive\Desktop\Software Enginering\SE6A\Web Engineering\WE\LibraryMgtSystem\obj\Debug\LibraryMgtSystem.ReturnBookForm.resources
 C:\Users\Hp\OneDrive\Desktop\Software Enginering\SE6A\Web Engineering\WE\LibraryMgtSystem\obj\Debug\LibraryMgtSystem.WelcomeForm.resources
 C:\Users\Hp\OneDrive\Desktop\Software Enginering\SE6A\Web Engineering\WE\LibraryMgtSystem\obj\Debug\LibraryMgtSystem.SignUpForm.resources
+C:\Users\Hp\OneDrive\Desktop\Software Enginering\SE6A\Advance Database Managment System\LibraryMgtSystem\FrontendBackend\bin\Debug\LibraryMgtSystem.exe.config
+C:\Users\Hp\OneDrive\Desktop\Software Enginering\SE6A\Advance Database Managment System\LibraryMgtSystem\FrontendBackend\bin\Debug\LibraryMgtSystem.exe
+C:\Users\Hp\OneDrive\Desktop\Software Enginering\SE6A\Advance Database Managment System\LibraryMgtSystem\FrontendBackend\bin\Debug\LibraryMgtSystem.pdb
+C:\Users\Hp\OneDrive\Desktop\Software Enginering\SE6A\Advance Database Managment System\LibraryMgtSystem\FrontendBackend\obj\Debug\LibraryMgtSystem.csproj.AssemblyReference.cache
+C:\Users\Hp\OneDrive\Desktop\Software Enginering\SE6A\Advance Database Managment System\LibraryMgtSystem\FrontendBackend\obj\Debug\LibraryMgtSystem.BooksForm.resources
+C:\Users\Hp\OneDrive\Desktop\Software Enginering\SE6A\Advance Database Managment System\LibraryMgtSystem\FrontendBackend\obj\Debug\LibraryMgtSystem.DashboardForm.resources
+C:\Users\Hp\OneDrive\Desktop\Software Enginering\SE6A\Advance Database Managment System\LibraryMgtSystem\FrontendBackend\obj\Debug\LibraryMgtSystem.IssueBookForm.resources
+C:\Users\Hp\OneDrive\Desktop\Software Enginering\SE6A\Advance Database Managment System\LibraryMgtSystem\FrontendBackend\obj\Debug\LibraryMgtSystem.LoginForm.resources
+C:\Users\Hp\OneDrive\Desktop\Software Enginering\SE6A\Advance Database Managment System\LibraryMgtSystem\FrontendBackend\obj\Debug\LibraryMgtSystem.MembersForm.resources
+C:\Users\Hp\OneDrive\Desktop\Software Enginering\SE6A\Advance Database Managment System\LibraryMgtSystem\FrontendBackend\obj\Debug\LibraryMgtSystem.Properties.Resources.resources
+C:\Users\Hp\OneDrive\Desktop\Software Enginering\SE6A\Advance Database Managment System\LibraryMgtSystem\FrontendBackend\obj\Debug\LibraryMgtSystem.RecordsForm.resources
+C:\Users\Hp\OneDrive\Desktop\Software Enginering\SE6A\Advance Database Managment System\LibraryMgtSystem\FrontendBackend\obj\Debug\LibraryMgtSystem.ReturnBookForm.resources
+C:\Users\Hp\OneDrive\Desktop\Software Enginering\SE6A\Advance Database Managment System\LibraryMgtSystem\FrontendBackend\obj\Debug\LibraryMgtSystem.SignUpForm.resources
+C:\Users\Hp\OneDrive\Desktop\Software Enginering\SE6A\Advance Database Managment System\LibraryMgtSystem\FrontendBackend\obj\Debug\LibraryMgtSystem.WelcomeForm.resources
+C:\Users\Hp\OneDrive\Desktop\Software Enginering\SE6A\Advance Database Managment System\LibraryMgtSystem\FrontendBackend\obj\Debug\LibraryMgtSystem.csproj.GenerateResource.cache
+C:\Users\Hp\OneDrive\Desktop\Software Enginering\SE6A\Advance Database Managment System\LibraryMgtSystem\FrontendBackend\obj\Debug\LibraryMgtSystem.csproj.CoreCompileInputs.cache
+C:\Users\Hp\OneDrive\Desktop\Software Enginering\SE6A\Advance Database Managment System\LibraryMgtSystem\FrontendBackend\obj\Debug\LibraryMgtSystem.exe
+C:\Users\Hp\OneDrive\Desktop\Software Enginering\SE6A\Advance Database Managment System\LibraryMgtSystem\FrontendBackend\obj\Debug\LibraryMgtSystem.pdb
+C:\Users\Hp\OneDrive\Desktop\Software Enginering\SE6A\Advance Database Managment System\LibraryMgtSystem\FrontendBackend\obj\Debug\LibraryMgtSystem.exe.config

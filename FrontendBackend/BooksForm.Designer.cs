@@ -28,55 +28,59 @@
 		/// </summary>
 		private void InitializeComponent()
 		{
-			this.dataGridView1 = new System.Windows.Forms.DataGridView();
+			this.dgvBooks = new System.Windows.Forms.DataGridView();
 			this.panel1 = new System.Windows.Forms.Panel();
+			this.label6 = new System.Windows.Forms.Label();
 			this.button5 = new System.Windows.Forms.Button();
-			this.button4 = new System.Windows.Forms.Button();
-			this.button3 = new System.Windows.Forms.Button();
-			this.button2 = new System.Windows.Forms.Button();
-			this.button1 = new System.Windows.Forms.Button();
-			this.comboBox1 = new System.Windows.Forms.ComboBox();
+			this.btnClear = new System.Windows.Forms.Button();
+			this.btnDeleteBook = new System.Windows.Forms.Button();
+			this.btnUpdateBook = new System.Windows.Forms.Button();
+			this.btnAddBook = new System.Windows.Forms.Button();
 			this.textBox4 = new System.Windows.Forms.TextBox();
-			this.textBox3 = new System.Windows.Forms.TextBox();
-			this.textBox2 = new System.Windows.Forms.TextBox();
-			this.textBox1 = new System.Windows.Forms.TextBox();
+			this.textAuthorId = new System.Windows.Forms.TextBox();
+			this.txtBookTitle = new System.Windows.Forms.TextBox();
+			this.textBookPublisher = new System.Windows.Forms.TextBox();
 			this.label5 = new System.Windows.Forms.Label();
 			this.label4 = new System.Windows.Forms.Label();
 			this.label3 = new System.Windows.Forms.Label();
 			this.label2 = new System.Windows.Forms.Label();
 			this.label1 = new System.Windows.Forms.Label();
-			this.label6 = new System.Windows.Forms.Label();
-			((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
+			this.textPrice = new System.Windows.Forms.TextBox();
+			this.label7 = new System.Windows.Forms.Label();
+			this.txtQuantity = new System.Windows.Forms.TextBox();
+			((System.ComponentModel.ISupportInitialize)(this.dgvBooks)).BeginInit();
 			this.panel1.SuspendLayout();
 			this.SuspendLayout();
 			// 
-			// dataGridView1
+			// dgvBooks
 			// 
-			this.dataGridView1.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.dataGridView1.BackgroundColor = System.Drawing.Color.White;
-			this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-			this.dataGridView1.Location = new System.Drawing.Point(0, 497);
-			this.dataGridView1.Name = "dataGridView1";
-			this.dataGridView1.RowHeadersWidth = 51;
-			this.dataGridView1.RowTemplate.Height = 24;
-			this.dataGridView1.Size = new System.Drawing.Size(1000, 150);
-			this.dataGridView1.TabIndex = 0;
+			this.dgvBooks.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.dgvBooks.BackgroundColor = System.Drawing.Color.White;
+			this.dgvBooks.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+			this.dgvBooks.Location = new System.Drawing.Point(0, 497);
+			this.dgvBooks.Name = "dgvBooks";
+			this.dgvBooks.RowHeadersWidth = 51;
+			this.dgvBooks.RowTemplate.Height = 24;
+			this.dgvBooks.Size = new System.Drawing.Size(1000, 150);
+			this.dgvBooks.TabIndex = 0;
 			// 
 			// panel1
 			// 
 			this.panel1.Anchor = System.Windows.Forms.AnchorStyles.None;
 			this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(23)))), ((int)(((byte)(43)))), ((int)(((byte)(77)))));
+			this.panel1.Controls.Add(this.txtQuantity);
+			this.panel1.Controls.Add(this.textPrice);
 			this.panel1.Controls.Add(this.label6);
 			this.panel1.Controls.Add(this.button5);
-			this.panel1.Controls.Add(this.button4);
-			this.panel1.Controls.Add(this.button3);
-			this.panel1.Controls.Add(this.button2);
-			this.panel1.Controls.Add(this.button1);
-			this.panel1.Controls.Add(this.comboBox1);
+			this.panel1.Controls.Add(this.btnClear);
+			this.panel1.Controls.Add(this.btnDeleteBook);
+			this.panel1.Controls.Add(this.btnUpdateBook);
+			this.panel1.Controls.Add(this.btnAddBook);
 			this.panel1.Controls.Add(this.textBox4);
-			this.panel1.Controls.Add(this.textBox3);
-			this.panel1.Controls.Add(this.textBox2);
-			this.panel1.Controls.Add(this.textBox1);
+			this.panel1.Controls.Add(this.textAuthorId);
+			this.panel1.Controls.Add(this.txtBookTitle);
+			this.panel1.Controls.Add(this.textBookPublisher);
+			this.panel1.Controls.Add(this.label7);
 			this.panel1.Controls.Add(this.label5);
 			this.panel1.Controls.Add(this.label4);
 			this.panel1.Controls.Add(this.label3);
@@ -86,154 +90,6 @@
 			this.panel1.Name = "panel1";
 			this.panel1.Size = new System.Drawing.Size(1000, 497);
 			this.panel1.TabIndex = 1;
-			// 
-			// button5
-			// 
-			this.button5.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.button5.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.button5.Location = new System.Drawing.Point(12, 12);
-			this.button5.Name = "button5";
-			this.button5.Size = new System.Drawing.Size(94, 38);
-			this.button5.TabIndex = 25;
-			this.button5.Text = "← Back";
-			this.button5.UseVisualStyleBackColor = true;
-			this.button5.Click += new System.EventHandler(this.button5_Click);
-			// 
-			// button4
-			// 
-			this.button4.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.button4.Location = new System.Drawing.Point(697, 349);
-			this.button4.Name = "button4";
-			this.button4.Size = new System.Drawing.Size(143, 47);
-			this.button4.TabIndex = 6;
-			this.button4.Text = "Clear";
-			this.button4.UseVisualStyleBackColor = true;
-			// 
-			// button3
-			// 
-			this.button3.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.button3.Location = new System.Drawing.Point(515, 349);
-			this.button3.Name = "button3";
-			this.button3.Size = new System.Drawing.Size(143, 47);
-			this.button3.TabIndex = 6;
-			this.button3.Text = "Delete BOOK";
-			this.button3.UseVisualStyleBackColor = true;
-			// 
-			// button2
-			// 
-			this.button2.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.button2.Location = new System.Drawing.Point(330, 349);
-			this.button2.Name = "button2";
-			this.button2.Size = new System.Drawing.Size(143, 47);
-			this.button2.TabIndex = 6;
-			this.button2.Text = "Update Book";
-			this.button2.UseVisualStyleBackColor = true;
-			// 
-			// button1
-			// 
-			this.button1.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.button1.Location = new System.Drawing.Point(141, 349);
-			this.button1.Name = "button1";
-			this.button1.Size = new System.Drawing.Size(143, 47);
-			this.button1.TabIndex = 6;
-			this.button1.Text = "Add Book";
-			this.button1.UseVisualStyleBackColor = true;
-			// 
-			// comboBox1
-			// 
-			this.comboBox1.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.comboBox1.FormattingEnabled = true;
-			this.comboBox1.Location = new System.Drawing.Point(330, 231);
-			this.comboBox1.Name = "comboBox1";
-			this.comboBox1.Size = new System.Drawing.Size(121, 31);
-			this.comboBox1.TabIndex = 5;
-			// 
-			// textBox4
-			// 
-			this.textBox4.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.textBox4.Location = new System.Drawing.Point(330, 186);
-			this.textBox4.Name = "textBox4";
-			this.textBox4.Size = new System.Drawing.Size(121, 30);
-			this.textBox4.TabIndex = 4;
-			// 
-			// textBox3
-			// 
-			this.textBox3.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.textBox3.Location = new System.Drawing.Point(330, 147);
-			this.textBox3.Name = "textBox3";
-			this.textBox3.Size = new System.Drawing.Size(121, 30);
-			this.textBox3.TabIndex = 3;
-			// 
-			// textBox2
-			// 
-			this.textBox2.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.textBox2.Location = new System.Drawing.Point(330, 107);
-			this.textBox2.Name = "textBox2";
-			this.textBox2.Size = new System.Drawing.Size(121, 30);
-			this.textBox2.TabIndex = 2;
-			// 
-			// textBox1
-			// 
-			this.textBox1.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.textBox1.Location = new System.Drawing.Point(330, 61);
-			this.textBox1.Name = "textBox1";
-			this.textBox1.Size = new System.Drawing.Size(121, 30);
-			this.textBox1.TabIndex = 1;
-			// 
-			// label5
-			// 
-			this.label5.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.label5.AutoSize = true;
-			this.label5.ForeColor = System.Drawing.Color.White;
-			this.label5.Location = new System.Drawing.Point(137, 234);
-			this.label5.Name = "label5";
-			this.label5.Size = new System.Drawing.Size(60, 23);
-			this.label5.TabIndex = 0;
-			this.label5.Text = "Status";
-			// 
-			// label4
-			// 
-			this.label4.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.label4.AutoSize = true;
-			this.label4.ForeColor = System.Drawing.Color.White;
-			this.label4.Location = new System.Drawing.Point(137, 186);
-			this.label4.Name = "label4";
-			this.label4.Size = new System.Drawing.Size(49, 23);
-			this.label4.TabIndex = 0;
-			this.label4.Text = "ISBN";
-			// 
-			// label3
-			// 
-			this.label3.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.label3.AutoSize = true;
-			this.label3.ForeColor = System.Drawing.Color.White;
-			this.label3.Location = new System.Drawing.Point(137, 147);
-			this.label3.Name = "label3";
-			this.label3.Size = new System.Drawing.Size(66, 23);
-			this.label3.TabIndex = 0;
-			this.label3.Text = "Author";
-			// 
-			// label2
-			// 
-			this.label2.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.label2.AutoSize = true;
-			this.label2.ForeColor = System.Drawing.Color.White;
-			this.label2.Location = new System.Drawing.Point(137, 107);
-			this.label2.Name = "label2";
-			this.label2.Size = new System.Drawing.Size(46, 23);
-			this.label2.TabIndex = 0;
-			this.label2.Text = "Title";
-			// 
-			// label1
-			// 
-			this.label1.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.label1.AutoSize = true;
-			this.label1.ForeColor = System.Drawing.Color.White;
-			this.label1.Location = new System.Drawing.Point(137, 61);
-			this.label1.Name = "label1";
-			this.label1.Size = new System.Drawing.Size(72, 23);
-			this.label1.TabIndex = 0;
-			this.label1.Text = "Book Id";
 			// 
 			// label6
 			// 
@@ -247,20 +103,187 @@
 			this.label6.TabIndex = 26;
 			this.label6.Text = "Books ";
 			// 
+			// button5
+			// 
+			this.button5.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.button5.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.button5.Location = new System.Drawing.Point(12, 12);
+			this.button5.Name = "button5";
+			this.button5.Size = new System.Drawing.Size(94, 38);
+			this.button5.TabIndex = 25;
+			this.button5.Text = "← Back";
+			this.button5.UseVisualStyleBackColor = true;
+			this.button5.Click += new System.EventHandler(this.button5_Click);
+			// 
+			// btnClear
+			// 
+			this.btnClear.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.btnClear.Location = new System.Drawing.Point(697, 349);
+			this.btnClear.Name = "btnClear";
+			this.btnClear.Size = new System.Drawing.Size(143, 47);
+			this.btnClear.TabIndex = 6;
+			this.btnClear.Text = "Clear";
+			this.btnClear.UseVisualStyleBackColor = true;
+			// 
+			// btnDeleteBook
+			// 
+			this.btnDeleteBook.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.btnDeleteBook.Location = new System.Drawing.Point(515, 349);
+			this.btnDeleteBook.Name = "btnDeleteBook";
+			this.btnDeleteBook.Size = new System.Drawing.Size(143, 47);
+			this.btnDeleteBook.TabIndex = 6;
+			this.btnDeleteBook.Text = "Delete BOOK";
+			this.btnDeleteBook.UseVisualStyleBackColor = true;
+			// 
+			// btnUpdateBook
+			// 
+			this.btnUpdateBook.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.btnUpdateBook.Location = new System.Drawing.Point(330, 349);
+			this.btnUpdateBook.Name = "btnUpdateBook";
+			this.btnUpdateBook.Size = new System.Drawing.Size(143, 47);
+			this.btnUpdateBook.TabIndex = 6;
+			this.btnUpdateBook.Text = "Update Book";
+			this.btnUpdateBook.UseVisualStyleBackColor = true;
+			// 
+			// btnAddBook
+			// 
+			this.btnAddBook.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.btnAddBook.Location = new System.Drawing.Point(141, 349);
+			this.btnAddBook.Name = "btnAddBook";
+			this.btnAddBook.Size = new System.Drawing.Size(143, 47);
+			this.btnAddBook.TabIndex = 6;
+			this.btnAddBook.Text = "Add Book";
+			this.btnAddBook.UseVisualStyleBackColor = true;
+			// 
+			// textBox4
+			// 
+			this.textBox4.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.textBox4.Location = new System.Drawing.Point(330, 128);
+			this.textBox4.Name = "textBox4";
+			this.textBox4.Size = new System.Drawing.Size(121, 30);
+			this.textBox4.TabIndex = 4;
+			// 
+			// textAuthorId
+			// 
+			this.textAuthorId.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.textAuthorId.Location = new System.Drawing.Point(330, 173);
+			this.textAuthorId.Name = "textAuthorId";
+			this.textAuthorId.Size = new System.Drawing.Size(121, 30);
+			this.textAuthorId.TabIndex = 3;
+			// 
+			// txtBookTitle
+			// 
+			this.txtBookTitle.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.txtBookTitle.Location = new System.Drawing.Point(330, 86);
+			this.txtBookTitle.Name = "txtBookTitle";
+			this.txtBookTitle.Size = new System.Drawing.Size(121, 30);
+			this.txtBookTitle.TabIndex = 2;
+			// 
+			// textBookPublisher
+			// 
+			this.textBookPublisher.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.textBookPublisher.Location = new System.Drawing.Point(330, 211);
+			this.textBookPublisher.Name = "textBookPublisher";
+			this.textBookPublisher.Size = new System.Drawing.Size(121, 30);
+			this.textBookPublisher.TabIndex = 1;
+			// 
+			// label5
+			// 
+			this.label5.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.label5.AutoSize = true;
+			this.label5.ForeColor = System.Drawing.Color.White;
+			this.label5.Location = new System.Drawing.Point(140, 252);
+			this.label5.Name = "label5";
+			this.label5.Size = new System.Drawing.Size(49, 23);
+			this.label5.TabIndex = 0;
+			this.label5.Text = "Price";
+			// 
+			// label4
+			// 
+			this.label4.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.label4.AutoSize = true;
+			this.label4.ForeColor = System.Drawing.Color.White;
+			this.label4.Location = new System.Drawing.Point(140, 131);
+			this.label4.Name = "label4";
+			this.label4.Size = new System.Drawing.Size(49, 23);
+			this.label4.TabIndex = 0;
+			this.label4.Text = "ISBN";
+			// 
+			// label3
+			// 
+			this.label3.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.label3.AutoSize = true;
+			this.label3.ForeColor = System.Drawing.Color.White;
+			this.label3.Location = new System.Drawing.Point(137, 173);
+			this.label3.Name = "label3";
+			this.label3.Size = new System.Drawing.Size(89, 23);
+			this.label3.TabIndex = 0;
+			this.label3.Text = "Author ID";
+			// 
+			// label2
+			// 
+			this.label2.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.label2.AutoSize = true;
+			this.label2.ForeColor = System.Drawing.Color.White;
+			this.label2.Location = new System.Drawing.Point(140, 89);
+			this.label2.Name = "label2";
+			this.label2.Size = new System.Drawing.Size(46, 23);
+			this.label2.TabIndex = 0;
+			this.label2.Text = "Title";
+			// 
+			// label1
+			// 
+			this.label1.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.label1.AutoSize = true;
+			this.label1.ForeColor = System.Drawing.Color.White;
+			this.label1.Location = new System.Drawing.Point(137, 211);
+			this.label1.Name = "label1";
+			this.label1.Size = new System.Drawing.Size(84, 23);
+			this.label1.TabIndex = 0;
+			this.label1.Text = "Publisher";
+			this.label1.Click += new System.EventHandler(this.label1_Click);
+			// 
+			// textPrice
+			// 
+			this.textPrice.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.textPrice.Location = new System.Drawing.Point(330, 252);
+			this.textPrice.Name = "textPrice";
+			this.textPrice.Size = new System.Drawing.Size(121, 30);
+			this.textPrice.TabIndex = 27;
+			// 
+			// label7
+			// 
+			this.label7.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.label7.AutoSize = true;
+			this.label7.ForeColor = System.Drawing.Color.White;
+			this.label7.Location = new System.Drawing.Point(137, 289);
+			this.label7.Name = "label7";
+			this.label7.Size = new System.Drawing.Size(124, 23);
+			this.label7.TabIndex = 0;
+			this.label7.Text = "Total Quantity";
+			// 
+			// txtQuantity
+			// 
+			this.txtQuantity.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.txtQuantity.Location = new System.Drawing.Point(330, 289);
+			this.txtQuantity.Name = "txtQuantity";
+			this.txtQuantity.Size = new System.Drawing.Size(121, 30);
+			this.txtQuantity.TabIndex = 27;
+			// 
 			// BooksForm
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(10F, 23F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.ClientSize = new System.Drawing.Size(1000, 647);
 			this.Controls.Add(this.panel1);
-			this.Controls.Add(this.dataGridView1);
+			this.Controls.Add(this.dgvBooks);
 			this.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.Margin = new System.Windows.Forms.Padding(4);
 			this.Name = "BooksForm";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
 			this.Text = "BooksForm";
 			this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
-			((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
+			((System.ComponentModel.ISupportInitialize)(this.dgvBooks)).EndInit();
 			this.panel1.ResumeLayout(false);
 			this.panel1.PerformLayout();
 			this.ResumeLayout(false);
@@ -269,23 +292,25 @@
 
 		#endregion
 
-		private System.Windows.Forms.DataGridView dataGridView1;
+		private System.Windows.Forms.DataGridView dgvBooks;
 		private System.Windows.Forms.Panel panel1;
 		private System.Windows.Forms.Label label1;
-		private System.Windows.Forms.Button button4;
-		private System.Windows.Forms.Button button3;
-		private System.Windows.Forms.Button button2;
-		private System.Windows.Forms.Button button1;
-		private System.Windows.Forms.ComboBox comboBox1;
+		private System.Windows.Forms.Button btnClear;
+		private System.Windows.Forms.Button btnDeleteBook;
+		private System.Windows.Forms.Button btnUpdateBook;
+		private System.Windows.Forms.Button btnAddBook;
 		private System.Windows.Forms.TextBox textBox4;
-		private System.Windows.Forms.TextBox textBox3;
-		private System.Windows.Forms.TextBox textBox2;
-		private System.Windows.Forms.TextBox textBox1;
+		private System.Windows.Forms.TextBox textAuthorId;
+		private System.Windows.Forms.TextBox txtBookTitle;
+		private System.Windows.Forms.TextBox textBookPublisher;
 		private System.Windows.Forms.Label label5;
 		private System.Windows.Forms.Label label4;
 		private System.Windows.Forms.Label label3;
 		private System.Windows.Forms.Label label2;
 		private System.Windows.Forms.Button button5;
 		private System.Windows.Forms.Label label6;
+		private System.Windows.Forms.TextBox textPrice;
+		private System.Windows.Forms.Label label7;
+		private System.Windows.Forms.TextBox txtQuantity;
 	}
 }

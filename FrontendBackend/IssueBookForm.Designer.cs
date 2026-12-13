@@ -29,20 +29,18 @@
 		private void InitializeComponent()
 		{
 			this.panel1 = new System.Windows.Forms.Panel();
-			this.button3 = new System.Windows.Forms.Button();
-			this.button2 = new System.Windows.Forms.Button();
-			this.button1 = new System.Windows.Forms.Button();
-			this.dateTimePicker2 = new System.Windows.Forms.DateTimePicker();
-			this.dateTimePicker1 = new System.Windows.Forms.DateTimePicker();
-			this.comboBox2 = new System.Windows.Forms.ComboBox();
-			this.comboBox1 = new System.Windows.Forms.ComboBox();
-			this.textBox1 = new System.Windows.Forms.TextBox();
+			this.label6 = new System.Windows.Forms.Label();
+			this.btnBack = new System.Windows.Forms.Button();
+			this.btnClear = new System.Windows.Forms.Button();
+			this.btnIssueBook = new System.Windows.Forms.Button();
+			this.dtpDueDate = new System.Windows.Forms.DateTimePicker();
+			this.dtpIssueDate = new System.Windows.Forms.DateTimePicker();
+			this.cmbMember = new System.Windows.Forms.ComboBox();
+			this.cmbBook = new System.Windows.Forms.ComboBox();
 			this.label5 = new System.Windows.Forms.Label();
 			this.label4 = new System.Windows.Forms.Label();
 			this.label3 = new System.Windows.Forms.Label();
 			this.label2 = new System.Windows.Forms.Label();
-			this.label1 = new System.Windows.Forms.Label();
-			this.label6 = new System.Windows.Forms.Label();
 			this.panel1.SuspendLayout();
 			this.SuspendLayout();
 			// 
@@ -51,97 +49,99 @@
 			this.panel1.Anchor = System.Windows.Forms.AnchorStyles.None;
 			this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(23)))), ((int)(((byte)(43)))), ((int)(((byte)(77)))));
 			this.panel1.Controls.Add(this.label6);
-			this.panel1.Controls.Add(this.button3);
-			this.panel1.Controls.Add(this.button2);
-			this.panel1.Controls.Add(this.button1);
-			this.panel1.Controls.Add(this.dateTimePicker2);
-			this.panel1.Controls.Add(this.dateTimePicker1);
-			this.panel1.Controls.Add(this.comboBox2);
-			this.panel1.Controls.Add(this.comboBox1);
-			this.panel1.Controls.Add(this.textBox1);
+			this.panel1.Controls.Add(this.btnBack);
+			this.panel1.Controls.Add(this.btnClear);
+			this.panel1.Controls.Add(this.btnIssueBook);
+			this.panel1.Controls.Add(this.dtpDueDate);
+			this.panel1.Controls.Add(this.dtpIssueDate);
+			this.panel1.Controls.Add(this.cmbMember);
+			this.panel1.Controls.Add(this.cmbBook);
 			this.panel1.Controls.Add(this.label5);
 			this.panel1.Controls.Add(this.label4);
 			this.panel1.Controls.Add(this.label3);
 			this.panel1.Controls.Add(this.label2);
-			this.panel1.Controls.Add(this.label1);
 			this.panel1.Location = new System.Drawing.Point(0, 0);
 			this.panel1.Name = "panel1";
 			this.panel1.Size = new System.Drawing.Size(1000, 647);
 			this.panel1.TabIndex = 0;
 			// 
-			// button3
+			// label6
 			// 
-			this.button3.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.button3.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.button3.Location = new System.Drawing.Point(12, 12);
-			this.button3.Name = "button3";
-			this.button3.Size = new System.Drawing.Size(94, 38);
-			this.button3.TabIndex = 25;
-			this.button3.Text = "← Back";
-			this.button3.UseVisualStyleBackColor = true;
-			this.button3.Click += new System.EventHandler(this.button3_Click);
+			this.label6.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.label6.AutoSize = true;
+			this.label6.Font = new System.Drawing.Font("Segoe UI", 15F);
+			this.label6.ForeColor = System.Drawing.Color.White;
+			this.label6.Location = new System.Drawing.Point(373, 15);
+			this.label6.Name = "label6";
+			this.label6.Size = new System.Drawing.Size(134, 35);
+			this.label6.TabIndex = 26;
+			this.label6.Text = "Issue Book";
 			// 
-			// button2
+			// btnBack
 			// 
-			this.button2.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.button2.Location = new System.Drawing.Point(379, 455);
-			this.button2.Name = "button2";
-			this.button2.Size = new System.Drawing.Size(140, 60);
-			this.button2.TabIndex = 18;
-			this.button2.Text = "Clear";
-			this.button2.UseVisualStyleBackColor = true;
+			this.btnBack.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.btnBack.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.btnBack.Location = new System.Drawing.Point(12, 12);
+			this.btnBack.Name = "btnBack";
+			this.btnBack.Size = new System.Drawing.Size(94, 38);
+			this.btnBack.TabIndex = 25;
+			this.btnBack.Text = "← Back";
+			this.btnBack.UseVisualStyleBackColor = true;
+			this.btnBack.Click += new System.EventHandler(this.button3_Click);
 			// 
-			// button1
+			// btnClear
 			// 
-			this.button1.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.button1.Location = new System.Drawing.Point(92, 455);
-			this.button1.Name = "button1";
-			this.button1.Size = new System.Drawing.Size(140, 60);
-			this.button1.TabIndex = 17;
-			this.button1.Text = "Issue Book";
-			this.button1.UseVisualStyleBackColor = true;
+			this.btnClear.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.btnClear.Location = new System.Drawing.Point(379, 455);
+			this.btnClear.Name = "btnClear";
+			this.btnClear.Size = new System.Drawing.Size(140, 60);
+			this.btnClear.TabIndex = 18;
+			this.btnClear.Text = "Clear";
+			this.btnClear.UseVisualStyleBackColor = true;
 			// 
-			// dateTimePicker2
+			// btnIssueBook
 			// 
-			this.dateTimePicker2.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.dateTimePicker2.Location = new System.Drawing.Point(379, 283);
-			this.dateTimePicker2.Name = "dateTimePicker2";
-			this.dateTimePicker2.Size = new System.Drawing.Size(200, 30);
-			this.dateTimePicker2.TabIndex = 16;
+			this.btnIssueBook.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.btnIssueBook.Location = new System.Drawing.Point(92, 455);
+			this.btnIssueBook.Name = "btnIssueBook";
+			this.btnIssueBook.Size = new System.Drawing.Size(140, 60);
+			this.btnIssueBook.TabIndex = 17;
+			this.btnIssueBook.Text = "Issue Book";
+			this.btnIssueBook.UseVisualStyleBackColor = true;
 			// 
-			// dateTimePicker1
+			// dtpDueDate
 			// 
-			this.dateTimePicker1.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.dateTimePicker1.Location = new System.Drawing.Point(379, 233);
-			this.dateTimePicker1.Name = "dateTimePicker1";
-			this.dateTimePicker1.Size = new System.Drawing.Size(200, 30);
-			this.dateTimePicker1.TabIndex = 15;
+			this.dtpDueDate.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.dtpDueDate.Location = new System.Drawing.Point(379, 283);
+			this.dtpDueDate.Name = "dtpDueDate";
+			this.dtpDueDate.Size = new System.Drawing.Size(200, 30);
+			this.dtpDueDate.TabIndex = 16;
 			// 
-			// comboBox2
+			// dtpIssueDate
 			// 
-			this.comboBox2.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.comboBox2.FormattingEnabled = true;
-			this.comboBox2.Location = new System.Drawing.Point(379, 178);
-			this.comboBox2.Name = "comboBox2";
-			this.comboBox2.Size = new System.Drawing.Size(200, 31);
-			this.comboBox2.TabIndex = 14;
+			this.dtpIssueDate.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.dtpIssueDate.Location = new System.Drawing.Point(379, 233);
+			this.dtpIssueDate.Name = "dtpIssueDate";
+			this.dtpIssueDate.Size = new System.Drawing.Size(200, 30);
+			this.dtpIssueDate.TabIndex = 15;
 			// 
-			// comboBox1
+			// cmbMember
 			// 
-			this.comboBox1.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.comboBox1.FormattingEnabled = true;
-			this.comboBox1.Location = new System.Drawing.Point(379, 122);
-			this.comboBox1.Name = "comboBox1";
-			this.comboBox1.Size = new System.Drawing.Size(200, 31);
-			this.comboBox1.TabIndex = 13;
+			this.cmbMember.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.cmbMember.FormattingEnabled = true;
+			this.cmbMember.Location = new System.Drawing.Point(379, 178);
+			this.cmbMember.Name = "cmbMember";
+			this.cmbMember.Size = new System.Drawing.Size(200, 31);
+			this.cmbMember.TabIndex = 14;
 			// 
-			// textBox1
+			// cmbBook
 			// 
-			this.textBox1.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.textBox1.Location = new System.Drawing.Point(379, 75);
-			this.textBox1.Name = "textBox1";
-			this.textBox1.Size = new System.Drawing.Size(200, 30);
-			this.textBox1.TabIndex = 12;
+			this.cmbBook.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.cmbBook.FormattingEnabled = true;
+			this.cmbBook.Location = new System.Drawing.Point(379, 122);
+			this.cmbBook.Name = "cmbBook";
+			this.cmbBook.Size = new System.Drawing.Size(200, 31);
+			this.cmbBook.TabIndex = 13;
 			// 
 			// label5
 			// 
@@ -177,9 +177,9 @@
 			this.label3.Location = new System.Drawing.Point(92, 178);
 			this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.label3.Name = "label3";
-			this.label3.Size = new System.Drawing.Size(130, 23);
+			this.label3.Size = new System.Drawing.Size(131, 23);
 			this.label3.TabIndex = 11;
-			this.label3.Text = "Member Name";
+			this.label3.Text = "Select Member";
 			this.label3.Click += new System.EventHandler(this.label1_Click);
 			// 
 			// label2
@@ -190,35 +190,10 @@
 			this.label2.Location = new System.Drawing.Point(92, 125);
 			this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.label2.Name = "label2";
-			this.label2.Size = new System.Drawing.Size(103, 23);
+			this.label2.Size = new System.Drawing.Size(104, 23);
 			this.label2.TabIndex = 11;
-			this.label2.Text = "Book Name";
+			this.label2.Text = "Select Book";
 			this.label2.Click += new System.EventHandler(this.label1_Click);
-			// 
-			// label1
-			// 
-			this.label1.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.label1.AutoSize = true;
-			this.label1.ForeColor = System.Drawing.Color.White;
-			this.label1.Location = new System.Drawing.Point(92, 75);
-			this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-			this.label1.Name = "label1";
-			this.label1.Size = new System.Drawing.Size(69, 23);
-			this.label1.TabIndex = 11;
-			this.label1.Text = "Issue Id";
-			this.label1.Click += new System.EventHandler(this.label1_Click);
-			// 
-			// label6
-			// 
-			this.label6.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.label6.AutoSize = true;
-			this.label6.Font = new System.Drawing.Font("Segoe UI", 15F);
-			this.label6.ForeColor = System.Drawing.Color.White;
-			this.label6.Location = new System.Drawing.Point(373, 15);
-			this.label6.Name = "label6";
-			this.label6.Size = new System.Drawing.Size(134, 35);
-			this.label6.TabIndex = 26;
-			this.label6.Text = "Issue Book";
 			// 
 			// IssueBookForm
 			// 
@@ -241,19 +216,17 @@
 		#endregion
 
 		private System.Windows.Forms.Panel panel1;
-		private System.Windows.Forms.Label label1;
 		private System.Windows.Forms.Label label5;
 		private System.Windows.Forms.Label label4;
 		private System.Windows.Forms.Label label3;
 		private System.Windows.Forms.Label label2;
-		private System.Windows.Forms.Button button2;
-		private System.Windows.Forms.Button button1;
-		private System.Windows.Forms.DateTimePicker dateTimePicker2;
-		private System.Windows.Forms.DateTimePicker dateTimePicker1;
-		private System.Windows.Forms.ComboBox comboBox2;
-		private System.Windows.Forms.ComboBox comboBox1;
-		private System.Windows.Forms.TextBox textBox1;
-		private System.Windows.Forms.Button button3;
+		private System.Windows.Forms.Button btnClear;
+		private System.Windows.Forms.Button btnIssueBook;
+		private System.Windows.Forms.DateTimePicker dtpDueDate;
+		private System.Windows.Forms.DateTimePicker dtpIssueDate;
+		private System.Windows.Forms.ComboBox cmbMember;
+		private System.Windows.Forms.ComboBox cmbBook;
+		private System.Windows.Forms.Button btnBack;
 		private System.Windows.Forms.Label label6;
 	}
 }
