@@ -37,29 +37,59 @@ namespace LibraryMgtSystem
 
 
 		// Load currently issued books into the ComboBox.
+
+		// Load currently issued books into ComboBox and DataGridView.
 		private void LoadOutstandingIssues()
 		{
-			string query = @"
-                SELECT
-                    I.IssueID,
-                    B.Title + ' - ' + M.MemberName AS IssueDetails
-                FROM Issues I
-                INNER JOIN Books B ON I.BookID = B.BookID
-                INNER JOIN Members M ON I.MemberID = M.MemberID
-                WHERE I.Status = 'Issued'
-                ORDER BY I.DueDate";
+			try
+			{
+				string query = @"
+            SELECT
+                I.IssueID,
+                B.Title AS BookTitle,
+                M.MemberName,
+                I.IssueDate,
+                I.DueDate,
+                I.Status
+            FROM Issues I
+            INNER JOIN Books B ON I.BookID = B.BookID
+            INNER JOIN Members M ON I.MemberID = M.MemberID
+            WHERE I.Status = 'Issued'
+            ORDER BY I.DueDate";
 
-			DataTable dt = DBAccess.GetData(query);
+				DataTable dt = DBAccess.GetData(query);
 
-			// Display book title and member name.
-			cmbIssue.DataSource = dt;
-			cmbIssue.DisplayMember = "IssueDetails";
+				// Display issued books in the ComboBox.
+				cmbIssue.DataSource = null;
+				cmbIssue.DisplayMember = "BookTitle";
+				cmbIssue.ValueMember = "IssueID";
+				cmbIssue.DataSource = dt;
+				cmbIssue.SelectedIndex = -1;
 
-			// Keep IssueID as the actual selected value.
-			cmbIssue.ValueMember = "IssueID";
+				// Display all issued books in the bottom DataGridView.
+				dgvIssuedBooks.DataSource = dt;
 
-			cmbIssue.SelectedIndex = -1;
+				// Make the table easier to read.
+				dgvIssuedBooks.AutoSizeColumnsMode =
+					DataGridViewAutoSizeColumnsMode.Fill;
+
+				dgvIssuedBooks.ReadOnly = true;
+				dgvIssuedBooks.AllowUserToAddRows = false;
+				dgvIssuedBooks.SelectionMode =
+					DataGridViewSelectionMode.FullRowSelect;
+
+				if (dt.Rows.Count == 0)
+				{
+					MessageBox.Show("There are currently no issued books.");
+				}
+			}
+			catch (Exception ex)
+			{
+				MessageBox.Show(
+					"Unable to load issued books: " + ex.Message);
+			}
 		}
+
 
 		private void button3_Click(object sender, EventArgs e)
 		{
@@ -133,6 +163,11 @@ namespace LibraryMgtSystem
 			cmbIssue.SelectedIndex = -1;
 			cmbCondition.SelectedIndex = 0;
 			dtpReturnDate.Value = DateTime.Today;
+		}
+
+		private void btnCalculateFine_Click(object sender, EventArgs e)
+		{
+			ClearFields();
 		}
 	}
 }
