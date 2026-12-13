@@ -42,24 +42,21 @@
 			this.pnlHeader = new System.Windows.Forms.Panel();
 			this.label10 = new System.Windows.Forms.Label();
 			this.panel1 = new System.Windows.Forms.Panel();
-			this.dataGridView1 = new System.Windows.Forms.DataGridView();
-			this.label11 = new System.Windows.Forms.Label();
 			this.panel5 = new System.Windows.Forms.Panel();
 			this.label9 = new System.Windows.Forms.Label();
-			this.label8 = new System.Windows.Forms.Label();
+			this.lblOverdueBooks = new System.Windows.Forms.Label();
 			this.panel4 = new System.Windows.Forms.Panel();
-			this.label7 = new System.Windows.Forms.Label();
+			this.lblIssuedBooks = new System.Windows.Forms.Label();
 			this.label6 = new System.Windows.Forms.Label();
 			this.panel3 = new System.Windows.Forms.Panel();
-			this.label5 = new System.Windows.Forms.Label();
+			this.lblTotalMembers = new System.Windows.Forms.Label();
 			this.label4 = new System.Windows.Forms.Label();
 			this.panel2 = new System.Windows.Forms.Panel();
-			this.label3 = new System.Windows.Forms.Label();
+			this.lblTotalBooks = new System.Windows.Forms.Label();
 			this.label2 = new System.Windows.Forms.Label();
 			this.pnlSidebar.SuspendLayout();
 			this.pnlHeader.SuspendLayout();
 			this.panel1.SuspendLayout();
-			((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
 			this.panel5.SuspendLayout();
 			this.panel4.SuspendLayout();
 			this.panel3.SuspendLayout();
@@ -234,10 +231,10 @@
 			this.label10.Anchor = System.Windows.Forms.AnchorStyles.None;
 			this.label10.AutoSize = true;
 			this.label10.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-			this.label10.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label10.Location = new System.Drawing.Point(174, 24);
+			this.label10.Font = new System.Drawing.Font("Segoe UI", 16.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label10.Location = new System.Drawing.Point(142, 9);
 			this.label10.Name = "label10";
-			this.label10.Size = new System.Drawing.Size(264, 25);
+			this.label10.Size = new System.Drawing.Size(429, 40);
 			this.label10.TabIndex = 1;
 			this.label10.Text = "Library Managment Dashboard";
 			// 
@@ -245,8 +242,6 @@
 			// 
 			this.panel1.Anchor = System.Windows.Forms.AnchorStyles.None;
 			this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(246)))), ((int)(((byte)(250)))));
-			this.panel1.Controls.Add(this.dataGridView1);
-			this.panel1.Controls.Add(this.label11);
 			this.panel1.Controls.Add(this.panel5);
 			this.panel1.Controls.Add(this.panel4);
 			this.panel1.Controls.Add(this.panel3);
@@ -256,37 +251,13 @@
 			this.panel1.Size = new System.Drawing.Size(680, 582);
 			this.panel1.TabIndex = 2;
 			// 
-			// dataGridView1
-			// 
-			this.dataGridView1.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.dataGridView1.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-			this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-			this.dataGridView1.Location = new System.Drawing.Point(0, 282);
-			this.dataGridView1.Name = "dataGridView1";
-			this.dataGridView1.RowHeadersWidth = 51;
-			this.dataGridView1.RowTemplate.Height = 24;
-			this.dataGridView1.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-			this.dataGridView1.Size = new System.Drawing.Size(680, 300);
-			this.dataGridView1.TabIndex = 5;
-			// 
-			// label11
-			// 
-			this.label11.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.label11.AutoSize = true;
-			this.label11.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label11.Location = new System.Drawing.Point(13, 365);
-			this.label11.Name = "label11";
-			this.label11.Size = new System.Drawing.Size(175, 23);
-			this.label11.TabIndex = 4;
-			this.label11.Text = "Recent Issue Records";
-			// 
 			// panel5
 			// 
 			this.panel5.Anchor = System.Windows.Forms.AnchorStyles.None;
 			this.panel5.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
 			this.panel5.Controls.Add(this.label9);
-			this.panel5.Controls.Add(this.label8);
-			this.panel5.Location = new System.Drawing.Point(323, 148);
+			this.panel5.Controls.Add(this.lblOverdueBooks);
+			this.panel5.Location = new System.Drawing.Point(351, 275);
 			this.panel5.Name = "panel5";
 			this.panel5.Size = new System.Drawing.Size(220, 115);
 			this.panel5.TabIndex = 3;
@@ -302,36 +273,36 @@
 			this.label9.TabIndex = 1;
 			this.label9.Text = "Overdue Books";
 			// 
-			// label8
+			// lblOverdueBooks
 			// 
-			this.label8.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.label8.AutoSize = true;
-			this.label8.Location = new System.Drawing.Point(51, 63);
-			this.label8.Name = "label8";
-			this.label8.Size = new System.Drawing.Size(28, 23);
-			this.label8.TabIndex = 0;
-			this.label8.Text = "20";
+			this.lblOverdueBooks.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.lblOverdueBooks.AutoSize = true;
+			this.lblOverdueBooks.Location = new System.Drawing.Point(51, 63);
+			this.lblOverdueBooks.Name = "lblOverdueBooks";
+			this.lblOverdueBooks.Size = new System.Drawing.Size(28, 23);
+			this.lblOverdueBooks.TabIndex = 0;
+			this.lblOverdueBooks.Text = "20";
 			// 
 			// panel4
 			// 
 			this.panel4.Anchor = System.Windows.Forms.AnchorStyles.None;
 			this.panel4.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-			this.panel4.Controls.Add(this.label7);
+			this.panel4.Controls.Add(this.lblIssuedBooks);
 			this.panel4.Controls.Add(this.label6);
-			this.panel4.Location = new System.Drawing.Point(30, 148);
+			this.panel4.Location = new System.Drawing.Point(63, 275);
 			this.panel4.Name = "panel4";
 			this.panel4.Size = new System.Drawing.Size(220, 115);
 			this.panel4.TabIndex = 2;
 			// 
-			// label7
+			// lblIssuedBooks
 			// 
-			this.label7.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.label7.AutoSize = true;
-			this.label7.Location = new System.Drawing.Point(41, 63);
-			this.label7.Name = "label7";
-			this.label7.Size = new System.Drawing.Size(28, 23);
-			this.label7.TabIndex = 1;
-			this.label7.Text = "20";
+			this.lblIssuedBooks.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.lblIssuedBooks.AutoSize = true;
+			this.lblIssuedBooks.Location = new System.Drawing.Point(41, 63);
+			this.lblIssuedBooks.Name = "lblIssuedBooks";
+			this.lblIssuedBooks.Size = new System.Drawing.Size(28, 23);
+			this.lblIssuedBooks.TabIndex = 1;
+			this.lblIssuedBooks.Text = "20";
 			// 
 			// label6
 			// 
@@ -348,22 +319,22 @@
 			// 
 			this.panel3.Anchor = System.Windows.Forms.AnchorStyles.None;
 			this.panel3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-			this.panel3.Controls.Add(this.label5);
+			this.panel3.Controls.Add(this.lblTotalMembers);
 			this.panel3.Controls.Add(this.label4);
-			this.panel3.Location = new System.Drawing.Point(323, 11);
+			this.panel3.Location = new System.Drawing.Point(351, 78);
 			this.panel3.Name = "panel3";
 			this.panel3.Size = new System.Drawing.Size(220, 115);
 			this.panel3.TabIndex = 1;
 			// 
-			// label5
+			// lblTotalMembers
 			// 
-			this.label5.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.label5.AutoSize = true;
-			this.label5.Location = new System.Drawing.Point(51, 62);
-			this.label5.Name = "label5";
-			this.label5.Size = new System.Drawing.Size(28, 23);
-			this.label5.TabIndex = 1;
-			this.label5.Text = "20";
+			this.lblTotalMembers.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.lblTotalMembers.AutoSize = true;
+			this.lblTotalMembers.Location = new System.Drawing.Point(51, 62);
+			this.lblTotalMembers.Name = "lblTotalMembers";
+			this.lblTotalMembers.Size = new System.Drawing.Size(28, 23);
+			this.lblTotalMembers.TabIndex = 1;
+			this.lblTotalMembers.Text = "20";
 			// 
 			// label4
 			// 
@@ -380,22 +351,22 @@
 			// 
 			this.panel2.Anchor = System.Windows.Forms.AnchorStyles.None;
 			this.panel2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-			this.panel2.Controls.Add(this.label3);
+			this.panel2.Controls.Add(this.lblTotalBooks);
 			this.panel2.Controls.Add(this.label2);
-			this.panel2.Location = new System.Drawing.Point(30, 11);
+			this.panel2.Location = new System.Drawing.Point(63, 78);
 			this.panel2.Name = "panel2";
 			this.panel2.Size = new System.Drawing.Size(220, 115);
 			this.panel2.TabIndex = 0;
 			// 
-			// label3
+			// lblTotalBooks
 			// 
-			this.label3.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.label3.AutoSize = true;
-			this.label3.Location = new System.Drawing.Point(28, 56);
-			this.label3.Name = "label3";
-			this.label3.Size = new System.Drawing.Size(28, 23);
-			this.label3.TabIndex = 1;
-			this.label3.Text = "20";
+			this.lblTotalBooks.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.lblTotalBooks.AutoSize = true;
+			this.lblTotalBooks.Location = new System.Drawing.Point(28, 56);
+			this.lblTotalBooks.Name = "lblTotalBooks";
+			this.lblTotalBooks.Size = new System.Drawing.Size(28, 23);
+			this.lblTotalBooks.TabIndex = 1;
+			this.lblTotalBooks.Text = "20";
 			// 
 			// label2
 			// 
@@ -428,8 +399,6 @@
 			this.pnlHeader.ResumeLayout(false);
 			this.pnlHeader.PerformLayout();
 			this.panel1.ResumeLayout(false);
-			this.panel1.PerformLayout();
-			((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
 			this.panel5.ResumeLayout(false);
 			this.panel5.PerformLayout();
 			this.panel4.ResumeLayout(false);
@@ -460,16 +429,14 @@
 		private System.Windows.Forms.Panel panel3;
 		private System.Windows.Forms.Panel panel2;
 		private System.Windows.Forms.Label label9;
-		private System.Windows.Forms.Label label8;
-		private System.Windows.Forms.Label label7;
+		private System.Windows.Forms.Label lblOverdueBooks;
+		private System.Windows.Forms.Label lblIssuedBooks;
 		private System.Windows.Forms.Label label6;
-		private System.Windows.Forms.Label label5;
+		private System.Windows.Forms.Label lblTotalMembers;
 		private System.Windows.Forms.Label label4;
-		private System.Windows.Forms.Label label3;
+		private System.Windows.Forms.Label lblTotalBooks;
 		private System.Windows.Forms.Label label2;
 		private System.Windows.Forms.Label label10;
-		private System.Windows.Forms.DataGridView dataGridView1;
-		private System.Windows.Forms.Label label11;
 		private System.Windows.Forms.Button button2;
 		private System.Windows.Forms.Button button3;
 	}

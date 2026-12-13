@@ -59,6 +59,7 @@
       <DependentUpon>DashboardForm.cs</DependentUpon>
     </Compile>
     <Compile Include="DBAccess.cs" />
+    <Compile Include="FunctionAccess.cs" />
     <Compile Include="IssueBookForm.cs">
       <SubType>Form</SubType>
     </Compile>

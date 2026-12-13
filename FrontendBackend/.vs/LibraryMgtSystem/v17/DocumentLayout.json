@@ -3,12 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|c:\\users\\hp\\onedrive\\desktop\\software enginering\\se6a\\advance database managment system\\librarymgtsystem\\frontendbackend\\recordsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|solutionrelative:recordsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|c:\\users\\hp\\onedrive\\desktop\\software enginering\\se6a\\advance database managment system\\librarymgtsystem\\frontendbackend\\booksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|solutionrelative:booksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|c:\\users\\hp\\onedrive\\desktop\\software enginering\\se6a\\advance database managment system\\librarymgtsystem\\frontendbackend\\booksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|solutionrelative:booksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|c:\\users\\hp\\onedrive\\desktop\\software enginering\\se6a\\advance database managment system\\librarymgtsystem\\frontendbackend\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|solutionrelative:dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|c:\\users\\hp\\onedrive\\desktop\\software enginering\\se6a\\advance database managment system\\librarymgtsystem\\frontendbackend\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|solutionrelative:dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|c:\\users\\hp\\onedrive\\desktop\\software enginering\\se6a\\advance database managment system\\librarymgtsystem\\frontendbackend\\functionaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|solutionrelative:functionaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|c:\\users\\hp\\onedrive\\desktop\\software enginering\\se6a\\advance database managment system\\librarymgtsystem\\frontendbackend\\returnbookform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|solutionrelative:returnbookform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|c:\\users\\hp\\onedrive\\desktop\\software enginering\\se6a\\advance database managment system\\librarymgtsystem\\frontendbackend\\recordsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|solutionrelative:recordsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|c:\\users\\hp\\onedrive\\desktop\\software enginering\\se6a\\advance database managment system\\librarymgtsystem\\frontendbackend\\recordsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -22,7 +42,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 362,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -46,7 +66,70 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BooksForm.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\BooksForm.cs",
+              "RelativeDocumentMoniker": "BooksForm.cs",
+              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\BooksForm.cs",
+              "RelativeToolTip": "BooksForm.cs",
+              "ViewState": "AgIAAOYAAAAAAAAAAAAUwCQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T17:05:27.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "BooksForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\BooksForm.cs",
+              "RelativeDocumentMoniker": "BooksForm.cs",
+              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\BooksForm.cs [Design]",
+              "RelativeToolTip": "BooksForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T17:05:23.428Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DashboardForm.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\DashboardForm.cs",
+              "RelativeDocumentMoniker": "DashboardForm.cs",
+              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\DashboardForm.cs*",
+              "RelativeToolTip": "DashboardForm.cs*",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAowBEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T16:52:41.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DashboardForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\DashboardForm.cs",
+              "RelativeDocumentMoniker": "DashboardForm.cs",
+              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\DashboardForm.cs [Design]*",
+              "RelativeToolTip": "DashboardForm.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T16:52:35.464Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FunctionAccess.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\FunctionAccess.cs",
+              "RelativeDocumentMoniker": "FunctionAccess.cs",
+              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\FunctionAccess.cs",
+              "RelativeToolTip": "FunctionAccess.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T16:49:34.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "ReturnBookForm.cs [Design]",
               "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\ReturnBookForm.cs",
               "RelativeDocumentMoniker": "ReturnBookForm.cs",
@@ -58,24 +141,24 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 6,
               "Title": "RecordsForm.cs [Design]",
               "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\RecordsForm.cs",
               "RelativeDocumentMoniker": "RecordsForm.cs",
-              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\RecordsForm.cs [Design]*",
-              "RelativeToolTip": "RecordsForm.cs [Design]*",
+              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\RecordsForm.cs [Design]",
+              "RelativeToolTip": "RecordsForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-13T16:09:21.955Z",
               "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 7,
               "Title": "RecordsForm.cs",
               "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\RecordsForm.cs",
               "RelativeDocumentMoniker": "RecordsForm.cs",
-              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\RecordsForm.cs*",
-              "RelativeToolTip": "RecordsForm.cs*",
+              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\RecordsForm.cs",
+              "RelativeToolTip": "RecordsForm.cs",
               "ViewState": "AgIAAGYAAAAAAAAAAAAawGAAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-13T15:11:00.421Z",
