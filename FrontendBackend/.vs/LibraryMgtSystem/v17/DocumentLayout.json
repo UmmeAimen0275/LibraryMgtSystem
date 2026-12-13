@@ -3,16 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|c:\\users\\hp\\onedrive\\desktop\\software enginering\\se6a\\advance database managment system\\librarymgtsystem\\frontendbackend\\signupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|solutionrelative:signupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|c:\\users\\hp\\onedrive\\desktop\\software enginering\\se6a\\advance database managment system\\librarymgtsystem\\frontendbackend\\membersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|solutionrelative:membersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|c:\\users\\hp\\onedrive\\desktop\\software enginering\\se6a\\advance database managment system\\librarymgtsystem\\frontendbackend\\dbaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|solutionrelative:dbaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|c:\\users\\hp\\onedrive\\desktop\\software enginering\\se6a\\advance database managment system\\librarymgtsystem\\frontendbackend\\signupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|solutionrelative:signupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|c:\\users\\hp\\onedrive\\desktop\\software enginering\\se6a\\advance database managment system\\librarymgtsystem\\frontendbackend\\membersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7BCBBD6-C737-4546-A0B1-3A4164C5BE70}|LibraryMgtSystem.csproj|solutionrelative:membersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 362,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -46,40 +42,27 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "DBAccess.cs",
-              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\DBAccess.cs",
-              "RelativeDocumentMoniker": "DBAccess.cs",
-              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\DBAccess.cs",
-              "RelativeToolTip": "DBAccess.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIoAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T09:14:10.262Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "SignUpForm.cs",
-              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\SignUpForm.cs",
-              "RelativeDocumentMoniker": "SignUpForm.cs",
-              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\SignUpForm.cs",
-              "RelativeToolTip": "SignUpForm.cs",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAYwDoAAAAeAAAAAAAAAA==",
+              "Title": "MembersForm.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\MembersForm.cs",
+              "RelativeDocumentMoniker": "MembersForm.cs",
+              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\MembersForm.cs",
+              "RelativeToolTip": "MembersForm.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAkwKMAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T09:02:44.892Z",
+              "WhenOpened": "2026-12-13T08:05:33.8Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "SignUpForm.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\SignUpForm.cs",
-              "RelativeDocumentMoniker": "SignUpForm.cs",
-              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\SignUpForm.cs [Design]",
-              "RelativeToolTip": "SignUpForm.cs [Design]",
+              "DocumentIndex": 1,
+              "Title": "MembersForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\MembersForm.cs",
+              "RelativeDocumentMoniker": "MembersForm.cs",
+              "ToolTip": "C:\\Users\\Hp\\OneDrive\\Desktop\\Software Enginering\\SE6A\\Advance Database Managment System\\LibraryMgtSystem\\FrontendBackend\\MembersForm.cs [Design]",
+              "RelativeToolTip": "MembersForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-12T09:02:41.711Z",
+              "WhenOpened": "2026-12-13T07:57:06.452Z",
               "EditorCaption": " [Design]"
             }
           ]

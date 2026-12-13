@@ -28,11 +28,12 @@
 		/// </summary>
 		private void InitializeComponent()
 		{
-			this.dvgMembers = new System.Windows.Forms.DataGridView();
+			this.dgvMembers = new System.Windows.Forms.DataGridView();
 			this.panel1 = new System.Windows.Forms.Panel();
+			this.btnClear = new System.Windows.Forms.Button();
 			this.label6 = new System.Windows.Forms.Label();
 			this.btnBack = new System.Windows.Forms.Button();
-			this.btnClear = new System.Windows.Forms.Button();
+			this.btnUpdateMember = new System.Windows.Forms.Button();
 			this.btnAddMember = new System.Windows.Forms.Button();
 			this.txtMemberAddress = new System.Windows.Forms.TextBox();
 			this.textMemberPhone = new System.Windows.Forms.TextBox();
@@ -42,30 +43,33 @@
 			this.label4 = new System.Windows.Forms.Label();
 			this.label3 = new System.Windows.Forms.Label();
 			this.label2 = new System.Windows.Forms.Label();
-			((System.ComponentModel.ISupportInitialize)(this.dvgMembers)).BeginInit();
+			((System.ComponentModel.ISupportInitialize)(this.dgvMembers)).BeginInit();
 			this.panel1.SuspendLayout();
 			this.SuspendLayout();
 			// 
-			// dvgMembers
+			// dgvMembers
 			// 
-			this.dvgMembers.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.dvgMembers.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-			this.dvgMembers.Location = new System.Drawing.Point(0, 431);
-			this.dvgMembers.Margin = new System.Windows.Forms.Padding(4);
-			this.dvgMembers.Name = "dvgMembers";
-			this.dvgMembers.ReadOnly = true;
-			this.dvgMembers.RowHeadersWidth = 51;
-			this.dvgMembers.RowTemplate.Height = 24;
-			this.dvgMembers.Size = new System.Drawing.Size(1000, 216);
-			this.dvgMembers.TabIndex = 0;
+			this.dgvMembers.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.dgvMembers.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+			this.dgvMembers.Location = new System.Drawing.Point(0, 431);
+			this.dgvMembers.Margin = new System.Windows.Forms.Padding(4);
+			this.dgvMembers.Name = "dgvMembers";
+			this.dgvMembers.ReadOnly = true;
+			this.dgvMembers.RowHeadersWidth = 51;
+			this.dgvMembers.RowTemplate.Height = 24;
+			this.dgvMembers.Size = new System.Drawing.Size(1000, 216);
+			this.dgvMembers.TabIndex = 0;
+			this.dgvMembers.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvMembers_CellClick);
+			this.dgvMembers.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvMembers_CellContentClick);
 			// 
 			// panel1
 			// 
 			this.panel1.Anchor = System.Windows.Forms.AnchorStyles.None;
 			this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(23)))), ((int)(((byte)(43)))), ((int)(((byte)(77)))));
+			this.panel1.Controls.Add(this.btnClear);
 			this.panel1.Controls.Add(this.label6);
 			this.panel1.Controls.Add(this.btnBack);
-			this.panel1.Controls.Add(this.btnClear);
+			this.panel1.Controls.Add(this.btnUpdateMember);
 			this.panel1.Controls.Add(this.btnAddMember);
 			this.panel1.Controls.Add(this.txtMemberAddress);
 			this.panel1.Controls.Add(this.textMemberPhone);
@@ -80,6 +84,17 @@
 			this.panel1.Name = "panel1";
 			this.panel1.Size = new System.Drawing.Size(1000, 431);
 			this.panel1.TabIndex = 1;
+			// 
+			// btnClear
+			// 
+			this.btnClear.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.btnClear.Location = new System.Drawing.Point(535, 345);
+			this.btnClear.Name = "btnClear";
+			this.btnClear.Size = new System.Drawing.Size(128, 51);
+			this.btnClear.TabIndex = 27;
+			this.btnClear.Text = "Clear";
+			this.btnClear.UseVisualStyleBackColor = true;
+			this.btnClear.Click += new System.EventHandler(this.btnClear_Click);
 			// 
 			// label6
 			// 
@@ -104,15 +119,16 @@
 			this.btnBack.UseVisualStyleBackColor = true;
 			this.btnBack.Click += new System.EventHandler(this.button3_Click);
 			// 
-			// btnClear
+			// btnUpdateMember
 			// 
-			this.btnClear.Anchor = System.Windows.Forms.AnchorStyles.None;
-			this.btnClear.Location = new System.Drawing.Point(326, 345);
-			this.btnClear.Name = "btnClear";
-			this.btnClear.Size = new System.Drawing.Size(128, 51);
-			this.btnClear.TabIndex = 17;
-			this.btnClear.Text = "Clear";
-			this.btnClear.UseVisualStyleBackColor = true;
+			this.btnUpdateMember.Anchor = System.Windows.Forms.AnchorStyles.None;
+			this.btnUpdateMember.Location = new System.Drawing.Point(326, 345);
+			this.btnUpdateMember.Name = "btnUpdateMember";
+			this.btnUpdateMember.Size = new System.Drawing.Size(172, 51);
+			this.btnUpdateMember.TabIndex = 17;
+			this.btnUpdateMember.Text = "Update Member";
+			this.btnUpdateMember.UseVisualStyleBackColor = true;
+			this.btnUpdateMember.Click += new System.EventHandler(this.btnUpdateMember_Click);
 			// 
 			// btnAddMember
 			// 
@@ -124,6 +140,7 @@
 			this.btnAddMember.TabIndex = 16;
 			this.btnAddMember.Text = "Add Member";
 			this.btnAddMember.UseVisualStyleBackColor = true;
+			this.btnAddMember.Click += new System.EventHandler(this.btnAddMember_Click);
 			// 
 			// txtMemberAddress
 			// 
@@ -213,14 +230,14 @@
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.ClientSize = new System.Drawing.Size(1000, 647);
 			this.Controls.Add(this.panel1);
-			this.Controls.Add(this.dvgMembers);
+			this.Controls.Add(this.dgvMembers);
 			this.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.Margin = new System.Windows.Forms.Padding(4);
 			this.Name = "MembersForm";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
 			this.Text = "MembersForm";
 			this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
-			((System.ComponentModel.ISupportInitialize)(this.dvgMembers)).EndInit();
+			((System.ComponentModel.ISupportInitialize)(this.dgvMembers)).EndInit();
 			this.panel1.ResumeLayout(false);
 			this.panel1.PerformLayout();
 			this.ResumeLayout(false);
@@ -229,7 +246,7 @@
 
 		#endregion
 
-		private System.Windows.Forms.DataGridView dvgMembers;
+		private System.Windows.Forms.DataGridView dgvMembers;
 		private System.Windows.Forms.Panel panel1;
 		private System.Windows.Forms.Label label4;
 		private System.Windows.Forms.Label label3;
@@ -237,11 +254,12 @@
 		private System.Windows.Forms.TextBox textMemberPhone;
 		private System.Windows.Forms.TextBox textMemberEmail;
 		private System.Windows.Forms.TextBox txtMemberName;
-		private System.Windows.Forms.Button btnClear;
+		private System.Windows.Forms.Button btnUpdateMember;
 		private System.Windows.Forms.Button btnAddMember;
 		private System.Windows.Forms.Button btnBack;
 		private System.Windows.Forms.Label label6;
 		private System.Windows.Forms.Label label7;
 		private System.Windows.Forms.TextBox txtMemberAddress;
+		private System.Windows.Forms.Button btnClear;
 	}
 }
